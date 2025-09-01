@@ -1,0 +1,297 @@
+
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ermine Games</title>
+    <!-- Подключение Tailwind CSS через CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        'eg-blue': '#00C6FF',
+                        'eg-light-blue': '#7DD3FC',
+                        'eg-medium-blue': '#38Bdf8',
+                        'eg-dark-blue': '#0C4A6E',
+                    },
+                    boxShadow: {
+                      'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 8px 16px rgba(0, 0, 0, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Подключение внешних файлов стилей и скриптов -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white font-sans overflow-x-hidden">
+
+    <!-- Секция хедера -->
+    <header class="bg-black text-white py-4 px-20 fixed top-0 w-full z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <!-- Вставьте путь к логотипу -->
+                <img src="pic/logo.png" alt="Ermine Games" class="w-auto h-10">
+            </a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#projects" class="hover:text-gray-400">Наши проекты</a>
+                <a href="#career" class="hover:text-gray-400">Карьера</a>
+                <a href="#about" class="hover:text-gray-400">О нас</a>
+                <a href="#contacts" class="hover:text-gray-400">Контакты</a>
+            </nav>
+            <!-- Кнопка мобильного меню -->
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Мобильное меню -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-black py-4">
+            <a href="#projects" class="block py-2 px-4 hover:bg-gray-800">Наши проекты</a>
+            <a href="#career" class="block py-2 px-4 hover:bg-gray-800">Карьера</a>
+            <a href="#about" class="block py-2 px-4 hover:bg-gray-800">О нас</a>
+            <a href="#contacts" class="block py-2 px-4 hover:bg-gray-800">Контакты</a>
+        </div>
+    </header>
+
+    <!-- Секция Hero -->
+    <section id="home" class="relative bg-black min-h-screen flex items-start justify-center text-white pt-48 overflow-hidden">
+        <!-- Вставьте путь к фоновому изображению -->
+          <div class="absolute inset-0 bg-cover bg-center opacity-50" style="background-image: url('pic/qq.png');"></div>
+        <div class="relative z-10 text-center px-16">
+            <h1 class="text-7xl md:text-9xl font-bold mb-4">
+                <div class="mb-2">ERMINE</div>
+                <div>GAMES</div>
+            </h1>
+            <p class="text-xl md:text-2xl text-eg-blue">Вы привносите скиллы — мы дадим импульс</p>
+        </div>
+    </section>
+
+    <!-- Секция Проекты -->
+    <section id="projects" class="relative bg-eg-blue text-white py-24 px-20 -mt-16 z-20">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-black">НАШИ ИГРЫ</h2>
+            <div class="flex items-center justify-center">
+                <button id="prev-game" class="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white shadow-lg hover:bg-gray-800 transition-colors mr-4">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div id="games-container" class="flex overflow-hidden relative space-x-6">
+                    <!-- Игра 1 -->
+                    <div class="flex-none w-96 bg-white text-black rounded-xl shadow-lg transition-transform duration-300 flex flex-col justify-between">
+                        <!-- Вставьте путь к изображению игры -->
+                        <img src="pic/mid.png" alt="Midguards game" class="rounded-t-xl w-full">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="font-bold text-xl mb-2">Midguards: Merge TD PvP (2025)</h3>
+                            <p class="text-sm text-gray-700 mb-4">
+                                Объединяйте героев и защищайте свою родину от великого зла в динамичных PvP-сражениях. Создавайте колоды и поднимайтесь в сезонных рейтингах.
+                            </p>
+                            <!-- Вставьте ссылку на Android -->
+                            <a href="#" class="block bg-black text-white py-2 text-center rounded-lg mb-2 hover:bg-gray-800 transition-colors">Android: Получить доступ</a>
+                            <!-- Вставьте ссылку на iOS -->
+                            <a href="#" class="block bg-eg-blue text-white py-2 text-center rounded-lg hover:bg-blue-600 transition-colors">iOS: Скоро</a>
+                        </div>
+                    </div>
+                    <!-- Игра 2 -->
+                    <div class="flex-none w-96 bg-white text-black rounded-xl shadow-lg transition-transform duration-300 flex flex-col justify-between">
+                        <!-- Вставьте путь к изображению игры -->
+                        <img src="pic/kami.png" alt="Crystal Kami game" class="rounded-t-xl w-full">
+                       <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="font-bold text-xl mb-2">Crystal Kami: Idle Pet Sim (2024)</h3>
+                            <p class="text-sm text-gray-700 mb-4">
+                                Тапай, чтобы собирать кристаллы, прокачивай космических питомцев, открывай апгрейды, делай квесты и исследуй мистическую вселенную в Telegram
+                            </p>
+                            <!-- Вставьте ссылку на игру -->
+                            <a href="#" class="block bg-black text-white py-2 text-center rounded-lg mb-2 hover:bg-gray-800 transition-colors">Запустить игру</a>
+                            <!-- Вставьте ссылку на группу -->
+                            <a href="#" class="block bg-white border border-gray-300 text-black py-2 text-center rounded-lg hover:bg-gray-100 transition-colors">Вступить в группу</a>
+                        </div>
+                    </div>
+                    <!-- Игра 3 -->
+                     <div class="flex-none w-96 bg-white text-black rounded-xl shadow-lg transition-transform duration-300 flex flex-col justify-between">
+                        <!-- Вставьте путь к изображению игры -->
+                        <img src="pic/ww.png" alt="Placeholder for a future game" class="rounded-t-xl w-full h-[250px] object-cover">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="font-bold text-xl mb-2">Здесь могла быть ваша игра</h3>
+                            <p class="text-sm text-gray-700 mb-4">
+                                Проект который мы создадим вместе.
+                            </p>
+                            <div class="mt-auto">
+                                <!-- Вставьте ссылку -->
+                                <a href="#" class="block bg-black text-white py-2 text-center rounded-lg mb-2 hover:bg-gray-800 transition-colors">Узнать больше</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button id="next-game" class="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white shadow-lg hover:bg-gray-800 transition-colors ml-4">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция О нас и Услуги -->
+    <section id="about" class="bg-black text-white py-16 px-20 relative z-10">
+        <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Левая колонка: О нас и Соразработка -->
+            <div>
+                <h2 class="text-4xl font-bold mb-6 text-eg-blue">О НАС</h2>
+                <p class="mb-6 leading-relaxed text-gray-300">
+                    Мы — Ermine Games: сплоченная команда 40+ дизайнеров, разработчиков и продуктовых мыслителей, основанная в 2017 ветеранами индустрии.
+                </p>
+                <p class="mb-6 leading-relaxed text-gray-300">
+                    Мы делаем игры, которые игроки правда любят — от глубокой стратегии до смелых экспериментов — и следим, чтобы они были не только веселыми, но и успешными.
+                </p>
+                <p class="mb-6 leading-relaxed text-gray-300">
+                    Мы движемся быстро, обходим корпоративную бюрократию и верим в здравый смысл, ответственность и прямоту.
+                </p>
+                <h2 class="text-4xl font-bold mb-6 text-eg-blue">СОРАЗРАБОТКА</h2>
+                <p class="mb-6 leading-relaxed text-gray-300">
+                    Есть игра, но не хватает огневой мощи? Мы вступаем в дело там, где это важно — помогаем командам двигаться быстрее, принимать более четкие решения по продукту и действительно укладываться в сроки. От геймлейных прототипов до масштабирования — мы привлекаем людей, налаживаем процессы и продвигаемся вперед, чтобы добиться результата.
+                </p>
+                
+                <div class="flex space-x-4 mt-8">
+                    <!-- Вставьте ссылки на кнопки -->
+                    <button class="bg-transparent border border-white text-white py-2 px-6 rounded-lg hover:bg-white hover:text-black transition-colors">Узнать больше</button>
+                    <button class="bg-eg-blue text-white py-2 px-6 rounded-lg hover:bg-blue-600 transition-colors">Предложить идею</button>
+                </div>
+            </div>
+            
+            <!-- Правая колонка: Вертикальная карусель услуг -->
+            <div class="overflow-hidden">
+                <h2 class="text-4xl font-bold mb-6 text-eg-blue">УСЛУГИ</h2>
+                <div class="flex flex-col items-center">
+                    <button id="prev-service" class="w-10 h-10 bg-eg-blue rounded-full flex items-center justify-center text-white shadow-lg hover:bg-blue-600 transition-colors mb-4">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+                    </button>
+                    <div id="services-container" class="vertical-scroll flex-grow">
+                        <div class="flex-shrink-0 w-full mb-4">
+                            <div class="bg-white text-black rounded-lg p-6 shadow-card border border-gray-700 relative overflow-visible">
+                                <p>Закроем пробелы в навыках и подключим практическую поддержку на всём цикле, чтобы ускориться и соблюсти сроки</p>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-full mb-4">
+                            <div class="bg-white text-black rounded-lg p-6 shadow-card border border-gray-700 relative overflow-visible">
+                                <p>Поможем с анализом данных, маркетинговой стратегией и принятием продуктовых решений, чтобы обеспечить ясность, прогресс и эффективное исполнение на каждом этапе</p>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-full mb-4">
+                            <div class="bg-white text-black rounded-lg p-6 shadow-card border border-gray-700 relative overflow-visible">
+                                <p>Будем привлекать пользователей и масштабировать продукты с помощью перфоманс-маркетинга и проверенных моделей роста</p>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-full mb-4">
+                            <div class="bg-white text-black rounded-lg p-6 shadow-card border border-gray-700 relative overflow-visible">
+                                <p>Наша экспертиза охватывает 2D и 3D игровые ресурсы, анимацию, концепт-арт, UI/UX-дизайн, полный цикл разработки игр</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="next-service" class="w-10 h-10 bg-eg-blue rounded-full flex items-center justify-center text-white shadow-lg hover:bg-blue-600 transition-colors mt-4">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-black h-16"></div> <!-- Разделитель для создания черной секции -->
+
+    <!-- Секция Карьера -->
+    <section id="career" class="relative bg-white text-black py-16 px-16 z-10">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-black">КАРЬЕРА</h2>
+            <p class="text-xl mb-8 text-black">Присоединяйтесь к нашей команде!</p>
+            <div class="flex items-center justify-center">
+                <button id="prev-job" class="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white shadow-lg hover:bg-gray-800 transition-colors mr-4">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div id="jobs-container" class="flex overflow-hidden relative space-x-6">
+                    <!-- Вакансия 1 -->
+                    <div class="flex-none w-96 bg-eg-light-blue rounded-xl p-6 shadow-lg text-white flex flex-col justify-between">
+                        <div class="flex-grow">
+                            <h3 class="font-bold text-xl mb-2">Senior Game Designer (Midcore)</h3>
+                            <p class="text-sm mb-4">Разработка основных игровых систем, прогрессий и монетизации для увлекательных midcore игр</p>
+                        </div>
+                        <div class="mt-auto">
+                            <!-- Вставьте ссылку на вакансию -->
+                            <a href="#" class="block bg-white text-black py-2 text-center rounded-lg hover:bg-gray-200 transition-colors">Задизайнить новую фичу</a>
+                        </div>
+                    </div>
+                    <!-- Вакансия 2 -->
+                    <div class="flex-none w-96 bg-eg-medium-blue rounded-xl p-6 shadow-lg text-white flex flex-col justify-between">
+                        <div class="flex-grow">
+                            <h3 class="font-bold text-xl mb-2">UX/UI Designer</h3>
+                            <p class="text-sm mb-4">Создавайте интуитивные интерфейсы и обеспечивайте бесшовный опыт, который повышает вовлеченность и юзабилити</p>
+                        </div>
+                        <div class="mt-auto">
+                            <!-- Вставьте ссылку на вакансию -->
+                            <a href="#" class="block bg-white text-black py-2 text-center rounded-lg hover:bg-gray-200 transition-colors">Провести юзабилити тест</a>
+                        </div>
+                    </div>
+                    <!-- Вакансия 3 -->
+                    <div class="flex-none w-96 bg-eg-light-blue rounded-xl p-6 shadow-lg text-white flex flex-col justify-between">
+                        <div class="flex-grow">
+                            <h3 class="font-bold text-xl mb-2">Не нашли себя?</h3>
+                            <p class="text-sm mb-4">Отправляйте нам свое резюме и мы обязательно ознакомимся с ним</p>
+                        </div>
+                        <div class="mt-auto">
+                            <!-- Вставьте ссылку на почту -->
+                            <a href="mailto:hr@erminegames.com" class="block bg-white text-black py-2 text-center rounded-lg hover:bg-gray-200 transition-colors">hr@erminegames.com</a>
+                        </div>
+                    </div>
+                </div>
+                <button id="next-job" class="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white shadow-lg hover:bg-gray-800 transition-colors ml-4">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-eg-blue h-16"></div> <!-- Разделитель для создания синей секции -->
+
+    <!-- Секция Контакты -->
+    <section id="contacts" class="bg-black text-white py-16 px-20 relative z-20">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-eg-blue">КОНТАКТЫ</h2>
+            <p class="mb-2">Тел: +7 (911) 092 82 22</p>
+            <p class="mb-2">Адрес эл. почты: erminegamespb@gmail.com</p>
+            <p class="mb-2">Почтовый адрес: 196247, г. Санкт-Петербург, пл. Конституции, д. 1 литера А, помещ. 1н ком. 534</p>
+            <div class="mt-6 flex justify-center space-x-4">
+                <!-- Вставьте ссылки на социальные сети и соответствующие иконки -->
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-black">
+                        <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zM9 10h6c1.104 0 2 .896 2 2s-.896 2-2 2h-6c-1.104 0-2-.896-2-2s.896-2 2-2z"/>
+                        <path d="M10 10v4" />
+                        <path d="M14 10v4" />
+                    </svg>
+                </a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-black">
+                        <path d="M21 8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/>
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M16 8a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"/>
+                    </svg>
+                </a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-black">
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <path d="M12 21.66c4.54-4.54 9-8.49 9-14.18C21 3.51 17.49 0 13 0c-4.49 0-8 3.51-8 7.48 0 5.69 4.46 9.64 9 14.18z"/>
+                    </svg>
+                </a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-black">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подключение внешнего файла скриптов -->
+    <script src="script.js"></script>
+</body>
+</html>
